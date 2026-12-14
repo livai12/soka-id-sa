@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.soka_cookies
+*.pkl
+*.out
+.env
